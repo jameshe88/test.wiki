@@ -1,5 +1,5 @@
 Welcome to the test wiki!
 
-* af
+* [[bbbb][aa]]
 * bb
 * fcc
