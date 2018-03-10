@@ -1,5 +1,0 @@
-Welcome to the test wiki!
-
-* [[story1][22aa]]
-* bb
-* fcc
