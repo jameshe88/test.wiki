@@ -2,9 +2,8 @@
 
 | name  | color  |
 |-------+--------|
-| james | red    |
-| yoyo  | yellow |
-|-------+--------|
 | daisy | blue   |
-|-------+--------|
 | tong  | purple |
+| *james* | red    |
+| yoyo  | yellow |
+
