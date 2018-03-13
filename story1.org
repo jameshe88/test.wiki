@@ -4,6 +4,5 @@
 |-------+--------|
 | daisy | blue   |
 | tong  | purple |
-| *james* | red    |
+| *james* | _red_  |
 | yoyo  | yellow |
-
