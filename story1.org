@@ -1,0 +1,10 @@
+* hello
+
+| name  | color  |
+|-------+--------|
+| james | red    |
+| yoyo  | yellow |
+|-------+--------|
+| daisy | blue   |
+|-------+--------|
+| tong  | purple |
