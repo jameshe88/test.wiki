@@ -5,7 +5,7 @@
 | daisy | +blue+ |
 | tong  | /purple/ |
 | *james* | red    |
-| yoyo  | yellow |
+| yoyo  | [[home][yellow]] |
 
 
 ** second level
