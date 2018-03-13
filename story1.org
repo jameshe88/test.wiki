@@ -2,7 +2,7 @@
 
 | name  | color  |
 |-------+--------|
-| daisy | +blue+ |
+| daisy | [[escape.png][UI]] |
 | tong  | /purple/ |
 | *james* | red    |
 | yoyo  | [[home][yellow]] |
