@@ -3,6 +3,6 @@
 | name  | color  |
 |-------+--------|
 | daisy | blue   |
-| tong  | purple |
-| *james* | _red_  |
+| tong  | /purple/ |
+| *james* | red    |
 | yoyo  | yellow |
