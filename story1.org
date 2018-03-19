@@ -25,7 +25,10 @@ bb
 
 cc
 
-| name       | color                                                                                                                               |
-|------------+-------------------------------------------------------------------------------------------------------------------------------------|
-| [[escape.png]] | This is a very long description. This is a very long description. This is a very long description. This is a very long description. |
-| [[escape.png]] | yellow                                                                                                                              |
+-------
+[[escape.png]]
+This is a very long description. This is a very long description. This is a very long description. This is a very long description.
+--------
+[[escape.png]]
+yellow                                                                                                                              |
+-------
