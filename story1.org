@@ -25,4 +25,7 @@ bb
 
 cc
 
-[[escape.png]]
+| name       | color  |
+|------------+--------|
+| [[escape.png]] | red    |
+| [[escape.png]] | yellow |
