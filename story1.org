@@ -27,8 +27,14 @@ cc
 
 -------
 [[escape.png]]
-This is a very long description. This is a very long description. This is a very long description. This is a very long description.
+1. aa
+2. bb
+3. cc
+4. dd
+5. ee
+6. ff
+7. gg
 --------
 [[escape.png]]
-yellow                                                                                                                              |
+yellow
 -------
