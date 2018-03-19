@@ -1,3 +1,5 @@
+#+STARTUP: showeverything
+
 * hello
 
 | name  | color  |
@@ -22,3 +24,5 @@ bb
 * bb
 
 cc
+
+[[escape.png]]
