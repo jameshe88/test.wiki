@@ -10,7 +10,7 @@
 | yoyo  | [[home][yellow]] |
 
 
-* [[escape.png][AA]]-------[[escape.png][BB]]
+* [[escape.png][AA]] - - - - - - - [[escape.png][BB]]
 
 
 * bb
