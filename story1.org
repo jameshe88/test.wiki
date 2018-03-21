@@ -12,9 +12,9 @@
 
 * world
 
-  - [ ]red
-  - [ ]yellow
-  - [ ]green
+  - []red
+  - []yellow
+  - []green
 
 * bb
 
