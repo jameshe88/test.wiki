@@ -1,6 +1,6 @@
 #+STARTUP: showeverything
 
-[[escape.png][Ongoing]] - - - - - - - [[escape.png][Done]]
+[[escape.png][/Ongoing/]] - - - - - - - [[escape.png][Done]]
 
 * hello
 
