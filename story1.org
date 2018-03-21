@@ -10,9 +10,8 @@
 | yoyo  | [[home][yellow]] |
 
 
-* world [0/3]
+* [[escape.png][AA]]    [[escape.png][BB]]
 
-** TODO hello
 
 * bb
 
