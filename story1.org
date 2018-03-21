@@ -10,11 +10,11 @@
 | yoyo  | [[home][yellow]] |
 
 
-* world
+* world [0/3]
 
-  - []red
-  - []yellow
-  - []green
+  - [ ]red
+  - [ ]yellow
+  - [ ]green
 
 * bb
 
