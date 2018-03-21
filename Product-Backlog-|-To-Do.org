@@ -1,6 +1,6 @@
 #+STARTUP: showeverything
 
-Check Also: [[escape.png][Product Backlog (Ongoing)]], [[escape.png][Product Backlog (Done)]]
+Check Also: [[Product-Backlog-%7C-Ongoing][Product Backlog (Ongoing)]], [[escape.png][Product Backlog (Done)]]
 
 * hello
 
