@@ -1,6 +1,6 @@
 #+STARTUP: showeverything
 
-Check Also: [[escape.png][Ongoing]], [[escape.png][Done]]
+Check Also: [[escape.png][Product Backlog - Ongoing]], [[escape.png][Product Backlog - Done]]
 
 * hello
 
