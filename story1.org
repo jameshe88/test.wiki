@@ -12,9 +12,7 @@
 
 * world [0/3]
 
-  - [ ]red
-  - [ ]yellow
-  - [ ]green
+** TODO hello
 
 * bb
 
