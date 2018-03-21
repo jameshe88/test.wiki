@@ -1,5 +1,7 @@
 #+STARTUP: showeverything
 
+[[escape.png][Ongoing]] - - - - - - - [[escape.png][Done]]
+
 * hello
 
 | name  | color  |
@@ -9,8 +11,6 @@
 | *james* | red    |
 | yoyo  | [[home][yellow]] |
 
-
-* [[escape.png][TODO]] - - - - - - - [[escape.png][Ongoing]] - - - - - - - [[escape.png][Done]]
 
 
 * bb
@@ -30,3 +30,4 @@ cc
 [[escape.png]]
 yellow
 -------
+
